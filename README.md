@@ -10,6 +10,14 @@ AgentHub is a workflow intelligence system for individuals and businesses who wa
 
 > **Status: active private development.** AgentHub is proprietary software. This repository is a product overview only. The source code is not public, and there is no public release yet.
 
+## At a glance
+
+- **Outcome to workflow:** a plain-English goal becomes a workflow you can see and edit.
+- **500+ LLMs:** choose a model for every step, through your own OpenRouter key and local Ollama.
+- **Token economics:** see the cost of each step and the whole run, with a budget that pauses the run.
+- **Human approval:** sensitive actions wait for your yes.
+- **No platform task credits:** you use your own model keys.
+
 ## How it works
 
 1. **Describe a goal** in plain English.
@@ -17,46 +25,66 @@ AgentHub is a workflow intelligence system for individuals and businesses who wa
 3. **Run it** and watch each step live, approving sensitive actions as they come up.
 4. **Save it** as a preset to reuse or schedule.
 
-## What makes it different
+## Visual Workflow Graph
 
-### Outcome to workflow
+Start with the result, not a blank canvas. **Outcome-to-Workflow** turns your goal into connected steps on a visual graph, ready to edit.
 
-Start with the result, not a blank canvas. AgentHub turns a goal into a step-by-step workflow you can edit on a visual graph. Each step can have its own agent and model, and passes its results on to the steps that follow.
+- **See the whole plan.** Every node shows its agent, its model, where that model runs, and its tools.
+- **Change anything.** Add, move, reorder or duplicate steps, and undo when you change your mind.
+- **Follow the handoffs.** Steps run in order, and each one passes its results on to the steps after it.
+- **Put gates where they matter.** Mark any step to wait for your approval before it runs.
 
-### Keyboard-first Command
+![A five-step product launch workflow on the visual graph, with a different model on each node and an approval gate on the last step](assets/workflow-graph.png)
+
+## Model Intel & Multi-LLM Orchestration
+
+One model is rarely best at everything. AgentHub gives you **500+ LLMs** through your own OpenRouter key and local Ollama, and lets you **mix and match them step by step**. In a single workflow, a fast model can gather research, a private local model can sort it, a strong reasoning model can write, and a coding model can build.
+
+**Model Intel** helps you pick the right one for each step:
+
+- **Ratings** for intelligence and coding, taken from published benchmarks. Models without a verified result say so.
+- **Speed** in tokens per second, marked as measured or estimated.
+- **Price** per million tokens, and context size.
+- **Abilities** such as vision, tool calling and readiness for agent work.
+
+![Model Intel comparing models by cost, speed, agent support, intelligence and coding, with the model picker open on OpenRouter and local Ollama options](assets/model-intel.png)
+
+### Your keys, your hardware
+
+Connect OpenRouter with your own key for hosted models. Connect Ollama to run open models on your own computer, free to use and with your messages staying there.
+
+![Model provider settings with OpenRouter and Ollama both connected](assets/settings.png)
+
+## Token Economics
+
+Know what work costs before, during and after it runs.
+
+- **Before:** an estimated cost for the workflow.
+- **During:** tokens and cost for every step, and a live total for the run.
+- **At the limit:** when a run reaches its budget, it pauses before the next step and asks whether to continue.
+- **Always:** no platform task credits. You use your own model keys, and AgentHub does not meter your work in credits.
+
+## Mission Control
+
+Follow a run as it happens. Every step shows its status, model, time, tokens and cost, and opens to show its input and output. The budget bar tracks the whole run against its limit. A failed step can be retried without starting over.
+
+![Mission Control: a four-step run at $0.09 of a $0.50 budget, with one step waiting for approval to send an email](assets/mission-control.png)
+
+### Human approval gates
+
+Sensitive actions, such as changing data in a connected app, stop and wait for a person. You see exactly what is about to happen, then approve or reject it on the step that is waiting.
+
+## Keyboard-first Command
 
 Type `/` to propose a workflow, create an image, check your email or switch models without leaving the keyboard. The model in use is always shown in the composer.
 
 ![The slash command menu open above the message composer](assets/command-slash-menu.png)
 
-### Model and local AI freedom
-
-Use the models you want, with your own keys. Bring your own OpenRouter key to reach a wide range of hosted models, or run open models on your own hardware with Ollama. You can mix both in one workflow and compare models by cost, speed and capability.
-
-![Model provider settings with OpenRouter and Ollama both connected](assets/settings.png)
-
-### Cost-aware control
-
-- **See the cost before you run**, with an estimate for the workflow.
-- **Watch it as you go**, with tokens and cost updating as each step works.
-- **Set a budget.** When a run reaches its limit, it pauses before the next step and asks whether to continue.
-- **No platform task credits.** You use your own model keys, and AgentHub does not meter your work in credits.
-
-### Human approval gates
-
-Sensitive actions, such as changing data in a connected app, stop and wait for a person. You see what is about to happen, then approve or reject it.
-
-### Live execution and preview: Mission Control
-
-Follow a run as it happens. Every step shows its status, model, time, tokens and cost, and opens to show its input and output. Approvals are answered right on the step that is waiting, and a failed step can be retried without starting over.
-
-![Mission Control: a four-step run at $0.10 of a $0.50 budget, with one step waiting for approval to send an email](assets/mission-control.png)
-
-### Connected tools and MCP
+## Connected tools and MCP
 
 Bring the apps you already use into your workflows, including Gmail, Google Calendar and GitHub. Generate images alongside your other work. AgentHub is also built around the Model Context Protocol (MCP), the open standard for connecting AI to tools.
 
-### A workspace that fits you
+## A workspace that fits you
 
 Choose from dark and light themes, and switch between Compact and Comfortable density.
 
@@ -64,7 +92,7 @@ Choose from dark and light themes, and switch between Compact and Comfortable de
 
 ## Availability
 
-AgentHub is being built in private and is not yet generally available. Features described here may change before release.
+AgentHub is being built in private and is not yet generally available. Features described here may change before release. Model counts, ratings, speeds and prices come from public sources and change over time.
 
 ## License
 
