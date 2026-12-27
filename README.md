@@ -1,12 +1,8 @@
 # AgentHub
 
-**Describe the outcome you want. AgentHub designs the workflow, shows you what it should cost, and runs it with you in control.**
+![AgentHub Command: a strategist kicks off the Northstar Coffee campaign, two client emails appear as cards, and a reply waits for approval](assets/command-chat-full.png)
 
-AgentHub is a workflow intelligence system for individuals and businesses who want to hand digital work to AI agents without losing sight of what those agents do or spend. Chat is how you talk to it. Workflows are what you get.
-
-![AgentHub Command: a chat showing two emails as cards, an answer with its model, tokens and cost, and a Gmail reply waiting for approval](assets/command-chat-full.png)
-
-*Screenshots show AgentHub with sample data.*
+**The AI operations OS for agencies and builders.** Describe the outcome a client needs. AgentHub designs the workflow, picks a model for each step, shows what it costs, and waits for your approval before anything goes out.
 
 > **Status: active private development.** AgentHub is proprietary software. This repository is a product overview only. The source code is not public, and there is no public release yet.
 
@@ -15,32 +11,54 @@ AgentHub is a workflow intelligence system for individuals and businesses who wa
 - **Outcome to workflow:** a plain-English goal becomes a workflow you can see and edit.
 - **500+ LLMs:** choose a model for every step, through your own OpenRouter key and local Ollama.
 - **Token economics:** see the cost of each step and the whole run, with a budget that pauses the run.
-- **Human approval:** sensitive actions wait for your yes.
+- **Human approval:** nothing is sent or published from your accounts until you say yes.
 - **No platform task credits:** you use your own model keys.
 
-## How it works
+## One campaign, from brief to published posts
 
-1. **Describe a goal** in plain English.
-2. **Review the workflow** AgentHub proposes: the steps, the agents, the models and the estimated cost.
-3. **Run it** and watch each step live, approving sensitive actions as they come up.
-4. **Save it** as a preset to reuse or schedule.
+The rest of this page follows one job: **Northstar Coffee's Spring Cold Brew Drop**. The client wants five social posts by March 18. Here is how an agency runs it in AgentHub.
 
-## Visual Workflow Graph
+*Northstar Coffee, the people and the messages are fictional. Every screenshot shows the AgentHub interface with sample data.*
 
-Start with the result, not a blank canvas. **Outcome-to-Workflow** turns your goal into connected steps on a visual graph, ready to edit.
+| Step | What happens | Model in this example |
+| --- | --- | --- |
+| 1. Client Brief | Read the brief and feedback in Gmail | Llama 3.2, running locally |
+| 2. Hook & Angle Strategist | Choose the angle and write five hooks | Claude Opus 5.6 |
+| 3. Platform Copywriter | Write for X, LinkedIn, Instagram and TikTok | DeepSeek V4.1 Flash |
+| 4. Creative Assets | Create images, or video with Higgsfield | Gemini 3.8 Flash |
+| 5. Human Approval Gate | Wait for you, then check posts and visuals against the brief | Claude Sonnet 5.6 |
+| 6. Schedule & Publish | Publish approved posts and add them to the calendar | GPT-6 Luna |
+
+## 1. Start in Command
+
+The strategist types one line: *"Kick off Northstar Coffee's Spring Cold Brew Drop. The brief is in Gmail."*
+
+AgentHub finds the client's emails and shows them as cards you can open, reply to or forward. It answers with a plan, and shows which model wrote it, how many tokens it used and what it cost. The reply to the client is drafted, but it waits for approval.
+
+### Keep your hands on the keyboard
+
+Type `/` in the middle of any chat to propose a workflow, create an image, check your email or switch models.
+
+![The slash command menu open above the message composer, in the middle of the Northstar Coffee chat](assets/command-slash-menu.png)
+
+## 2. See the plan on the Visual Workflow Graph
+
+**Outcome-to-Workflow** turns the goal into six connected steps on a visual graph.
 
 - **See the whole plan.** Every node shows its agent, its model, where that model runs, and its tools.
 - **Change anything.** Add, move, reorder or duplicate steps, and undo when you change your mind.
 - **Follow the handoffs.** Steps run in order, and each one passes its results on to the steps after it.
 - **Put gates where they matter.** Mark any step to wait for your approval before it runs.
 
-![A five-step product launch workflow on the visual graph, with a different model on each node and an approval gate on the last step](assets/workflow-graph.png)
+Save the workflow as a preset, and the next client campaign starts from there.
 
-## Model Intel & Multi-LLM Orchestration
+![The six-step Northstar Coffee pipeline: client brief, strategist, copywriter, creative assets, human approval gate, then schedule and publish](assets/workflow-graph.png)
 
-One model is rarely best at everything. AgentHub gives you **500+ LLMs** through your own OpenRouter key and local Ollama, and lets you **mix and match them step by step**. In a single workflow, a fast model can gather research, a private local model can sort it, a strong reasoning model can write, and a coding model can build.
+## 3. Match each step to the right model with Model Intel
 
-**Model Intel** helps you pick the right one for each step:
+One model is rarely best at everything. AgentHub gives you **500+ LLMs** through your own OpenRouter key and local Ollama, and lets you **mix and match them step by step**. For Northstar Coffee, a top-rated model sets the strategy, a fast, low-cost model writes the drafts, and a local model reads the brief.
+
+**Model Intel** shows what you need to choose:
 
 - **Ratings** for intelligence and coding, taken from published benchmarks. Models without a verified result say so.
 - **Speed** in tokens per second, marked as measured or estimated.
@@ -49,44 +67,49 @@ One model is rarely best at everything. AgentHub gives you **500+ LLMs** through
 
 ![Model Intel comparing models by cost, speed, agent support, intelligence and coding, with the model picker open on OpenRouter and local Ollama options](assets/model-intel.png)
 
-### Your keys, your hardware
+### Token economics
 
-Connect OpenRouter with your own key for hosted models. Connect Ollama to run open models on your own computer, free to use and with your messages staying there.
-
-![Model provider settings with OpenRouter and Ollama both connected](assets/settings.png)
-
-## Token Economics
-
-Know what work costs before, during and after it runs.
-
-- **Before:** an estimated cost for the workflow.
-- **During:** tokens and cost for every step, and a live total for the run.
+- **Before a run:** an estimated cost for the workflow.
+- **During a run:** tokens and cost for every step, and a live total.
 - **At the limit:** when a run reaches its budget, it pauses before the next step and asks whether to continue.
 - **Always:** no platform task credits. You use your own model keys, and AgentHub does not meter your work in credits.
 
-## Mission Control
+## 4. Run it in Mission Control, and approve what goes out
 
-Follow a run as it happens. Every step shows its status, model, time, tokens and cost, and opens to show its input and output. The budget bar tracks the whole run against its limit. A failed step can be retried without starting over.
+Mission Control follows the campaign live. Every step shows its status, model, time, tokens and cost, and opens to show its input and output. The budget bar tracks the whole run against its limit. A failed step can be retried without starting over.
 
-![Mission Control: a four-step run at $0.09 of a $0.50 budget, with one step waiting for approval to send an email](assets/mission-control.png)
+When the last step is ready to post to LinkedIn, it stops. You see the exact text that will be published, then choose **Approve & Continue** or **Stop / Reject**. Posts for other channels go out the same way once their accounts are connected.
 
-### Human approval gates
+![Mission Control running the Northstar Coffee campaign at $0.08 of a $0.50 budget, with the LinkedIn post waiting for approval](assets/mission-control.png)
 
-Sensitive actions, such as changing data in a connected app, stop and wait for a person. You see exactly what is about to happen, then approve or reject it on the step that is waiting.
+## 5. Connect the agency stack
 
-## Keyboard-first Command
+Connect the tools a campaign needs, each with your own account. Anything that changes data asks you first.
 
-Type `/` to propose a workflow, create an image, check your email or switch models without leaving the keyboard. The model in use is always shown in the composer.
+![Connected Systems with Gmail, GitHub, LinkedIn, Google Calendar and Higgsfield connected, and other tools ready to connect](assets/connected-tools.png)
 
-![The slash command menu open above the message composer](assets/command-slash-menu.png)
+Every tool shows where it really stands. In this sample workspace:
 
-## Connected tools and MCP
+| Status | What it means | Examples |
+| --- | --- | --- |
+| **Connected** | This account is signed in and ready to use | Gmail, Google Calendar, GitHub, LinkedIn, Higgsfield |
+| **Ready to connect** | Supported, and waiting for you to sign in | Instagram, TikTok, YouTube, Pinterest, Metricool |
+| **Needs owner setup** | The workspace owner has to register an app with that service first | X / Twitter, Buffer |
+| **Not available yet** | Listed, but it cannot be connected today | Hootsuite |
 
-Bring the apps you already use into your workflows, including Gmail, Google Calendar and GitHub. Generate images alongside your other work. AgentHub is also built around the Model Context Protocol (MCP), the open standard for connecting AI to tools.
+![Social and marketing tools with their real status, below the workspace's MCP servers](assets/connected-tools-social.png)
 
-## A workspace that fits you
+**Images** are built in, using your own OpenRouter key.
 
-Choose from dark and light themes, and switch between Compact and Comfortable density.
+**MCP:** AgentHub is built around the Model Context Protocol, the open standard for connecting AI to tools. You can also list your own MCP servers in the workspace. Listing a server does not connect or authorize it by itself.
+
+## 6. Your keys, your hardware, your workspace
+
+**Bring your own key.** Connect OpenRouter with your own key for hosted models. **Run models locally.** Connect Ollama to use open models on your own computer, free to use and with your messages to the model staying there.
+
+![Model provider settings with OpenRouter and Ollama both connected](assets/settings.png)
+
+**Make it comfortable.** Choose from dark and light themes, and switch between Compact and Comfortable density.
 
 ![Appearance settings with four themes and the Compact and Comfortable density toggle](assets/settings-appearance.png)
 
