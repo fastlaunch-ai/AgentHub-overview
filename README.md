@@ -4,12 +4,16 @@
 
 **The AI operations OS for agencies and builders.** Describe the outcome a client needs. AgentHub designs the workflow, picks a model for each step, shows what it costs, and waits for your approval before anything goes out.
 
+### You are the orchestrator
+
+**LLM-agnostic. Bring your own key. Cloud or local.** AgentHub doesn't tie you to one AI company. Use **your own OpenRouter key** for hundreds of hosted models, run open models on your own computer with **Ollama**, or mix both in one workflow. You decide which model does each step, what it may spend, and what gets approved. AgentHub does the coordinating.
+
 > **Status: active private development.** AgentHub is proprietary software. This repository is a product overview only. The source code is not public, and there is no public release yet.
 
 ## At a glance
 
 - **Outcome to workflow:** a plain-English goal becomes a workflow you can see and edit.
-- **500+ LLMs:** choose a model for every step, through your own OpenRouter key and local Ollama.
+- **LLM-agnostic, 500+ models:** choose any model for every step, through your own OpenRouter key (BYOK) and local Ollama.
 - **28 ready-made workflows:** start from a preset, with its modeled cost, runtime and risk shown up front.
 - **Scheduling built in:** run client work on a calendar, with reliability figures you can check.
 - **Token economics:** see the cost of each step and the whole run, with a budget that pauses the run.
@@ -75,7 +79,7 @@ Every card shows what to expect before you run it:
 
 ## 4. Match each step to the right model with Model Intel
 
-One model is rarely best at everything. AgentHub gives you **500+ LLMs** through your own OpenRouter key and local Ollama, and lets you **mix and match them step by step**. For Northstar Coffee, a top-rated model sets the strategy, a fast, low-cost model writes the drafts, and a local model reads the brief.
+One model is rarely best at everything, so you orchestrate the mix. AgentHub gives you **500+ LLMs** through your own OpenRouter key and local Ollama, and lets you **mix and match them step by step**. For Northstar Coffee, a top-rated model sets the strategy, a fast, low-cost model writes the drafts, and a local model reads the brief.
 
 **Model Intel** shows what you need to choose:
 
