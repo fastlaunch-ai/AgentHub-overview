@@ -10,6 +10,8 @@
 
 - **Outcome to workflow:** a plain-English goal becomes a workflow you can see and edit.
 - **500+ LLMs:** choose a model for every step, through your own OpenRouter key and local Ollama.
+- **28 ready-made workflows:** start from a preset, with its modeled cost, runtime and risk shown up front.
+- **Scheduling built in:** run client work on a calendar, with reliability figures you can check.
 - **Token economics:** see the cost of each step and the whole run, with a budget that pauses the run.
 - **Human approval:** nothing is sent or published from your accounts until you say yes.
 - **No platform task credits:** you use your own model keys.
@@ -54,7 +56,24 @@ Save the workflow as a preset, and the next client campaign starts from there.
 
 ![The six-step Northstar Coffee pipeline: client brief, strategist, copywriter, creative assets, human approval gate, then schedule and publish](assets/workflow-graph.png)
 
-## 3. Match each step to the right model with Model Intel
+## 3. Or start from the Preset Workflow Library & Blueprints
+
+Agencies don't have to build from scratch. The library has **28 ready-made workflows**, plus packs and blueprints. You can also start from a business scenario, such as **Post Daily Content**, **Weekly Client Reporting** or **Monthly SEO Audit**.
+
+Every card shows what to expect before you run it:
+
+| Preset | Modeled runtime | Modeled cost | Risk | Automation | Review stages |
+| --- | --- | --- | --- | --- | --- |
+| **Social Media Pipeline** | 24 min | about $0.12 | Medium | 67% | 2 |
+| **Content Factory** | 19 min | about $0.08 | Medium | 75% | 1 |
+| **Research Pipeline** | 10 min | about $0.04 | Medium | 100% | None |
+| **SEO Audit** | 11 min | about $0.06 | Medium | 67% | 1 |
+
+**Install**, **Schedule** or **Run now** opens a proposal for you to review first. Runtime and cost are estimates, and the actual figures depend on the models you choose.
+
+![The preset library with business scenarios, filters, and cards for Social Media Pipeline, Content Factory, Research Pipeline and SEO Audit](assets/preset-workflows.png)
+
+## 4. Match each step to the right model with Model Intel
 
 One model is rarely best at everything. AgentHub gives you **500+ LLMs** through your own OpenRouter key and local Ollama, and lets you **mix and match them step by step**. For Northstar Coffee, a top-rated model sets the strategy, a fast, low-cost model writes the drafts, and a local model reads the brief.
 
@@ -74,7 +93,7 @@ One model is rarely best at everything. AgentHub gives you **500+ LLMs** through
 - **At the limit:** when a run reaches its budget, it pauses before the next step and asks whether to continue.
 - **Always:** no platform task credits. You use your own model keys, and AgentHub does not meter your work in credits.
 
-## 4. Run it in Mission Control, and approve what goes out
+## 5. Run it in Mission Control, and approve what goes out
 
 Mission Control follows the campaign live. Every step shows its status, model, time, tokens and cost, and opens to show its input and output. The budget bar tracks the whole run against its limit. A failed step can be retried without starting over.
 
@@ -82,7 +101,20 @@ When the last step is ready to post to LinkedIn, it stops. You see the exact tex
 
 ![Mission Control running the Northstar Coffee campaign at $0.08 of a $0.50 budget, with the LinkedIn post waiting for approval](assets/mission-control.png)
 
-## 5. Connect the agency stack
+## 6. Schedule it on the Automation OS Calendar
+
+One launch is a campaign. Every weekday at 09:00 is a service. Once the Northstar Coffee posts work, the agency schedules them next to research, client reports and the rest of its client work.
+
+- **One calendar for everything:** see workflows and approvals by **Month, Week, Day or Agenda**, and drag a run to move it.
+- **Conflict detection:** runs that start within 30 minutes of each other are flagged, and **Find next open slot** suggests a free time.
+- **Stay in control:** filter to **High Risk**, or use **Pause all today** when a client asks you to hold everything.
+- **Keep it tidy:** **Sweep approvals** closes requests that have passed their time limit, and **Run pass** checks for due work right away.
+
+The strip at the top shows whether the automation can be trusted: missed runs, duplicates prevented, **Queue Depth**, **Retry Rate**, recovery rate, **Dead Letters** (runs that failed and need attention), schedule accuracy and an overall **Reliability Score**.
+
+![Automation OS calendar for January 2027 with completed and scheduled client runs, below eight reliability readings](assets/automation-calendar.png)
+
+## 7. Connect the agency stack
 
 Connect the tools a campaign needs, each with your own account. Anything that changes data asks you first.
 
@@ -103,7 +135,7 @@ Every tool shows where it really stands. In this sample workspace:
 
 **MCP:** AgentHub is built around the Model Context Protocol, the open standard for connecting AI to tools. You can also list your own MCP servers in the workspace. Listing a server does not connect or authorize it by itself.
 
-## 6. Your keys, your hardware, your workspace
+## 8. Your keys, your hardware, your workspace
 
 **Bring your own key.** Connect OpenRouter with your own key for hosted models. **Run models locally.** Connect Ollama to use open models on your own computer, free to use and with your messages to the model staying there.
 
