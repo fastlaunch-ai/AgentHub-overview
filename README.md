@@ -4,6 +4,10 @@
 
 AgentHub is a workflow intelligence system for individuals and businesses who want to hand digital work to AI agents without losing sight of what those agents do or spend. Chat is how you talk to it. Workflows are what you get.
 
+![AgentHub Command: a chat showing two emails as cards, an answer with its model, tokens and cost, and a Gmail reply waiting for approval](assets/command-chat-full.png)
+
+*Screenshots show AgentHub with sample data.*
+
 > **Status: active private development.** AgentHub is proprietary software. This repository is a product overview only. The source code is not public, and there is no public release yet.
 
 ## How it works
@@ -19,9 +23,17 @@ AgentHub is a workflow intelligence system for individuals and businesses who wa
 
 Start with the result, not a blank canvas. AgentHub turns a goal into a step-by-step workflow you can edit on a visual graph. Each step can have its own agent and model, and passes its results on to the steps that follow.
 
+### Keyboard-first Command
+
+Type `/` to propose a workflow, create an image, check your email or switch models without leaving the keyboard. The model in use is always shown in the composer.
+
+![The slash command menu open above the message composer](assets/command-slash-menu.png)
+
 ### Model and local AI freedom
 
 Use the models you want, with your own keys. Bring your own OpenRouter key to reach a wide range of hosted models, or run open models on your own hardware with Ollama. You can mix both in one workflow and compare models by cost, speed and capability.
+
+![Model provider settings with OpenRouter and Ollama both connected](assets/settings.png)
 
 ### Cost-aware control
 
@@ -38,9 +50,17 @@ Sensitive actions, such as changing data in a connected app, stop and wait for a
 
 Follow a run as it happens. Every step shows its status, model, time, tokens and cost, and opens to show its input and output. Approvals are answered right on the step that is waiting, and a failed step can be retried without starting over.
 
+![Mission Control: a four-step run at $0.10 of a $0.50 budget, with one step waiting for approval to send an email](assets/mission-control.png)
+
 ### Connected tools and MCP
 
 Bring the apps you already use into your workflows, including Gmail, Google Calendar and GitHub. Generate images alongside your other work. AgentHub is also built around the Model Context Protocol (MCP), the open standard for connecting AI to tools.
+
+### A workspace that fits you
+
+Choose from dark and light themes, and switch between Compact and Comfortable density.
+
+![Appearance settings with four themes and the Compact and Comfortable density toggle](assets/settings-appearance.png)
 
 ## Availability
 
