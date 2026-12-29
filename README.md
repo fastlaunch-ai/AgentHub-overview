@@ -6,7 +6,7 @@
 
 ### You are the orchestrator
 
-**LLM-agnostic. Bring your own key. Cloud or local.** AgentHub doesn't tie you to one AI company. Use **your own OpenRouter key** for hundreds of hosted models, run open models on your own computer with **Ollama**, or mix both in one workflow. You decide which model does each step, what it may spend, and what gets approved. AgentHub does the coordinating.
+**LLM-agnostic. Bring your own key. Cloud or local.** AgentHub doesn't tie you to one AI company. Use **your own OpenRouter key** for hundreds of hosted models, connect OpenAI, Anthropic, Google Gemini, xAI, Mistral, DeepSeek or Groq directly, run open models on your own computer with **Ollama**, or mix both in one workflow. You decide which model does each step, what it may spend, and what gets approved. AgentHub does the coordinating.
 
 > **Status: active private development.** AgentHub is proprietary software. This repository is a product overview only. The source code is not public, and there is no public release yet.
 
@@ -15,14 +15,44 @@
 - **Outcome to workflow:** a plain-English goal becomes a workflow you can see and edit.
 - **LLM-agnostic, 500+ models:** choose any model for every step, through your own OpenRouter key (BYOK) and local Ollama.
 - **28 ready-made workflows:** start from a preset, with its modeled cost, runtime and risk shown up front.
+- **See it before it goes out:** videos play in chat, and every social post is laid out like its app before you approve it.
+- **Live screens:** watch several workflows side by side, and pop any screen out.
 - **Scheduling built in:** run client work on a calendar, with reliability figures you can check.
 - **Token economics:** see the cost of each step and the whole run, with a budget that pauses the run.
 - **Human approval:** nothing is sent or published from your accounts until you say yes.
 - **No platform task credits:** you use your own model keys.
 
+## Watch it happen: from chat to posted
+
+One message. One video. One Instagram Reel, and the rest of the week scheduled.
+
+![AgentHub in chat: the prompt, the Higgsfield video, the Instagram post, and the week scheduled](assets/chat-to-posted.gif)
+
+*Real AgentHub screens with sample services standing in for the AI model, Higgsfield, Instagram and Metricool. The video is a drawn sample, and nothing was sent to a real account. The video and "posted" screens were taken once the run had finished, so the Inspector beside them already shows every post.*
+
+**1. Ask in chat.** One message covers the video, the Instagram Reel and the other platforms.
+
+![The prompt in Command, asking for a launch video, an Instagram Reel and scheduled posts on five other platforms](assets/story-1-prompt.png)
+
+**2. Get the video in chat.** Once you approve the request, Higgsfield makes the video, and it plays right where you asked for it.
+
+![The finished launch video playing in the chat](assets/story-2-video.png)
+
+**3. See the post before it goes out.** The approval shows the Reel laid out like Instagram, with the exact details listed under it.
+
+![The approval request showing the Instagram Reel as a draft](assets/story-3-approve-post.png)
+
+**4. Posted.** The post appears in chat and in the Inspector. It says **Posted** only once Instagram confirms it.
+
+![The Instagram post marked Posted in the chat and in the Inspector](assets/story-4-posted.png)
+
+**5. The rest of the week.** One approval schedules TikTok, YouTube, LinkedIn, Facebook and X through Metricool.
+
+![Mock posts for TikTok, YouTube, LinkedIn, Facebook and X, each marked Scheduled](assets/story-5-week.png)
+
 ## One campaign, from brief to published posts
 
-The rest of this page follows one job: **Northstar Coffee's Spring Cold Brew Drop**. The client wants five social posts by March 18. Here is how an agency runs it in AgentHub.
+The rest of this page follows another job in more detail: **Northstar Coffee's Spring Cold Brew Drop**. The client wants five social posts by March 18. Here is how an agency runs it in AgentHub.
 
 *Northstar Coffee, the people and the messages are fictional. Every screenshot shows the AgentHub interface with sample data.*
 
@@ -46,6 +76,10 @@ AgentHub finds the client's emails and shows them as cards you can open, reply t
 Type `/` in the middle of any chat to propose a workflow, create an image, check your email or switch models.
 
 ![The slash command menu open above the message composer, in the middle of the Northstar Coffee chat](assets/command-slash-menu.png)
+
+### Or just say it
+
+Press the microphone and speak your goal. AgentHub turns it into text for you to check before you send it.
 
 ## 2. See the plan on the Visual Workflow Graph
 
@@ -90,6 +124,14 @@ One model is rarely best at everything, so you orchestrate the mix. AgentHub giv
 
 ![Model Intel comparing models by cost, speed, agent support, intelligence and coding, with the model picker open on OpenRouter and local Ollama options](assets/model-intel.png)
 
+### Protection when a model changes or fails
+
+- **Pin a version,** and get a warning when a model name can move to a newer version.
+- **Answers are checked:** an empty or badly formatted answer is not passed on to the next step.
+- **Set fallback models:** if the first model cannot answer, the next one takes over, and a **Fallback used** badge says so.
+
+![Mission Control with five completed steps, one marked Fallback used, and the last step waiting for approval](assets/mission-control-fallback.png)
+
 ### Token economics
 
 - **Before a run:** an estimated cost for the workflow.
@@ -104,6 +146,16 @@ Mission Control follows the campaign live. Every step shows its status, model, t
 When the last step is ready to post to LinkedIn, it stops. You see the exact text that will be published, then choose **Approve & Continue** or **Stop / Reject**. Posts for other channels go out the same way once their accounts are connected.
 
 ![Mission Control running the Northstar Coffee campaign at $0.08 of a $0.50 budget, with the LinkedIn post waiting for approval](assets/mission-control.png)
+
+### Watch several workflows at once
+
+The Inspector shows a live screen for each workflow that is running, one at a time or in a grid. **Pause**, **Approve** and **Stop** are on the screens.
+
+![Three sample screens side by side in the Inspector, one of them waiting for approval](assets/live-screens.png)
+
+Pop a screen out to keep it beside your work. It stays linked to its step in the workflow, which is highlighted.
+
+![A pop-out monitor with a sample schedule waiting for approval, beside its highlighted workflow step](assets/live-screen-popout.png)
 
 ## 6. Schedule it on the Automation OS Calendar
 
@@ -135,13 +187,13 @@ Every tool shows where it really stands. In this sample workspace:
 
 ![Social and marketing tools with their real status, below the workspace's MCP servers](assets/connected-tools-social.png)
 
-**Images** are built in, using your own OpenRouter key.
+**Images** are built in, using your own OpenRouter key. **Videos** come from your own Higgsfield account and play in chat.
 
 **MCP:** AgentHub is built around the Model Context Protocol, the open standard for connecting AI to tools. You can also list your own MCP servers in the workspace. Listing a server does not connect or authorize it by itself.
 
 ## 8. Your keys, your hardware, your workspace
 
-**Bring your own key.** Connect OpenRouter with your own key for hosted models. **Run models locally.** Connect Ollama to use open models on your own computer, free to use and with your messages to the model staying there.
+**Bring your own key.** Connect OpenRouter with your own key for hosted models, or connect a provider such as OpenAI or Anthropic directly. Saved keys are encrypted and kept separate for each account. **Run models locally.** Connect Ollama to use open models on your own computer, free to use and with your messages to the model staying there.
 
 ![Model provider settings with OpenRouter and Ollama both connected](assets/settings.png)
 
